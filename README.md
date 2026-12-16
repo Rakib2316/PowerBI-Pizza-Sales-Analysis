@@ -30,7 +30,7 @@ This dashboard presents an overview of pizza sales performance, including revenu
 
 It also provides daily and monthly order trends, sales distribution by pizza category and size, and total pizzas sold by category.
 
-[Pizza Sales Overview Dashboard](Pic1.png)
+![Pizza Sales Overview Dashboard](Pic1.png)
 
 ### 2. Pizza Product Performance Dashboard
 
