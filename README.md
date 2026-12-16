@@ -30,7 +30,7 @@ This dashboard presents an overview of pizza sales performance, including revenu
 
 It also provides daily and monthly order trends, sales distribution by pizza category and size, and total pizzas sold by category.
 
-[![Pizza Sales Overview Dashboard](pic1.png)]
+[Pizza Sales Overview Dashboard](Pic1.png)
 
 ### 2. Pizza Product Performance Dashboard
 
@@ -42,7 +42,7 @@ This dashboard focuses on product-level performance by comparing the top 5 and b
 
 It helps identify the best-selling and lowest-performing pizza products.
 
-![Pizza Product Performance Dashboard](pic2.png)
+![Pizza Product Performance Dashboard](Pic2.png)
 
 ## 📈 Key Performance Indicators (KPIs)
 
